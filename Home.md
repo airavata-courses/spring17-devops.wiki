@@ -8,7 +8,7 @@ Come up with DevOps solutions including but not limited to Infrastructure provis
 DevOps for Airavata can be divided into following subcategories:
 * **Cloud Provisioning:** 
     * This is an important part of DevOps solution, which will aid to build, manage and keep account of cloud infrastructure. As Airavata deployments span multiple cloud vendors, it was important to use an infrastructure-as-code which is cloud agnostic in nature, Hence we have compared two tools, namely, terraform and Ansible. This Blog post will provide a detailed overview of the comparison, [Blog by Anuj Bhandar](https://anujbhan.github.io/blogs/devops-on-openstack)
-    * The infrastructure-as-code, mainly terraform, is already pushed to the repository, this wiki page will describe the folder structure and instructions to run them.
+    * The infrastructure-as-code, mainly terraform, is already pushed to the repository, this wiki page will describe the folder structure and instructions to run them. [code isntructions](https://github.com/airavata-courses/spring17-devops/wiki/code-structure-and-build-Instructions)
 * **Issue Tracking:**
 For every development task – bug, feature request, whatever – we create a unique issue to track it. Long-running projects have an “epic” issue that all the discrete task issues link to. Obviously all this is best practice anyway, mostly because you can use each issue’s unique ID to track the change from concept to deployment. Having a single reference point makes it easier to track the state of work. As you may have guessed, we use JIRA for this purpose.
 * **Continuous Integration:**
